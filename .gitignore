@@ -1,0 +1,128 @@
+############################
+# Python 相关
+############################
+
+# 编译产生的文件
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C 扩展
+*.so
+
+# 安装打包相关
+.Python
+build/
+dist/
+*.egg-info/
+*.eggs/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# 虚拟环境
+.venv/
+venv/
+env/
+ENV/
+venv.bak/
+venv-*/  # virtualenv/pyenv
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Jupyter
+.ipynb_checkpoints
+
+# 类型检查器
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+
+############################
+# 编辑器 & IDE
+############################
+
+# VS Code
+.cursor/
+.vscode/
+
+# PyCharm / IntelliJ
+.idea/
+*.iml
+
+############################
+# 日志 & 历史
+############################
+
+# 日志文件
+logs/
+*.log
+
+# 命令历史
+.history/
+
+
+############################
+# 前端/Node 项目相关
+############################
+
+node_modules/
+dist/
+
+############################
+# 其他临时文件夹
+############################
+
+migrations/
+temp/
+
+############################
+# 构建工具文件
+############################
+
+config/
+script/
+template/
+utils/
+############################
+# 大文件 - 不适合 Git 追踪
+############################
+*.zip
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.rar
+*.7z
+*.tar.gz
+
+# 图片生成文件（非源码）
+feature_importance.png
+random_forest_schematic*.png
+random_forest_graphviz.png
+
+# 数据库文件
+*.sqlite3
+*.db
+*.sqlite
+
+# 运行时生成的数据
+algorithm/dataset/data/
+algorithm/runs/
+algorithm/.streamlit*.log
+
+# 操作系统文件
+Thumbs.db
+.DS_Store
+
+# Python 虚拟环境（可能在任何子目录）
+tools/my_python_dir/
+tools/my_python.exe
+tools/my_pythonw.exe
+algorithm/.venv/
+server/.venv/
+
+# npm
+web/node_modules/

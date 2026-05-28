@@ -1,0 +1,111 @@
+@import './base.css';
+
+html {
+  background: transparent;
+  overflow: visible;
+}
+
+:root {
+  /* === Core palette: Dark theme (aligned with login page) === */
+  --color-bg: transparent;
+  --color-bg-secondary: #0A0F2A;
+  --color-bg-tertiary: rgba(255, 255, 255, 0.03);
+  --color-bg-elevated: rgba(255, 255, 255, 0.08);
+  --color-surface: rgba(255, 255, 255, 0.05);
+  --color-surface-hover: rgba(255, 255, 255, 0.08);
+
+  /* === Text === */
+  --color-text-primary: #FFFFFF;
+  --color-text-secondary: rgba(255, 255, 255, 0.65);
+  --color-text-muted: rgba(255, 255, 255, 0.35);
+
+  /* === Brand: Blue (same as login page submit button #2563EB) === */
+  --color-accent: #3B82F6;
+  --color-accent-soft: rgba(59, 130, 246, 0.12);
+  --color-accent-glow: rgba(59, 130, 246, 0.2);
+  --color-accent-hover: #60A5FA;
+
+  /* === CTA === */
+  --color-cta: #3B82F6;
+  --color-cta-soft: rgba(59, 130, 246, 0.12);
+
+  /* === Semantic === */
+  --color-success: #30D158;
+  --color-warning: #FF9F0A;
+  --color-error: #FF453A;
+  --color-error-soft: rgba(255, 69, 58, 0.1);
+  --color-info: #3B82F6;
+
+  /* === Borders (glass-style) === */
+  --color-border: rgba(255, 255, 255, 0.08);
+  --color-border-hover: rgba(255, 255, 255, 0.15);
+  --color-border-active: #3B82F6;
+
+  /* === Radius === */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 20px;
+
+  /* === Shadows (blue glow instead of hard shadows) === */
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 4px 14px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 8px 32px rgba(0, 0, 0, 0.5);
+  --shadow-glow: 0 0 20px rgba(59, 130, 246, 0.15);
+
+  /* === Typography === */
+  --font-display: -apple-system, 'SF Pro Display', 'Helvetica Neue', 'PingFang SC', sans-serif;
+  --font-sans: -apple-system, 'SF Pro Text', 'Helvetica Neue', 'PingFang SC', sans-serif;
+  --font-mono: 'SF Mono', 'SF Pro Text', -apple-system, monospace;
+
+  /* === Transitions === */
+  --transition-fast: 200ms cubic-bezier(0.32, 0.94, 0.6, 1);
+  --transition-base: 350ms cubic-bezier(0.32, 0.94, 0.6, 1);
+  --transition-slow: 500ms cubic-bezier(0.32, 0.94, 0.6, 1);
+
+  /* === Extras === */
+  --color-highlight-row: rgba(255, 255, 255, 0.03);
+  --color-card-shadow: 0 4px 24px rgba(0, 0, 0, 0.4);
+  --color-badge-bg: rgba(59, 130, 246, 0.12);
+  --color-badge-text: #60A5FA;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  color: var(--color-text-primary);
+  background: transparent;
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 1.47059;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow: visible;
+  overflow-x: clip;
+}
+
+#app {
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 0;
+  font-weight: normal;
+  position: relative;
+  z-index: 1;
+}
+
+a {
+  text-decoration: none;
+  color: var(--color-accent);
+  transition: color var(--transition-fast);
+}
+
+a:hover {
+  color: var(--color-accent-hover);
+}
+
+::selection {
+  background: var(--color-accent-soft);
+  color: var(--color-accent);
+}

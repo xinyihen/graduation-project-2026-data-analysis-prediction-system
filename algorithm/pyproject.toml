@@ -1,0 +1,76 @@
+[project]
+name = "template"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "faker>=37.4.2",
+    "langchain-core>=0.3.69",
+    "lightgbm>=4.6.0",
+    "matplotlib>=3.10.3",
+    "openai>=1.97.0",
+    "opencv-python>=4.11.0.86",
+    "pandas==2.2",
+    "python-dotenv>=1.0.0",
+    "requests>=2.32.0",
+    "scikit-learn>=1.7.1",
+    "seaborn>=0.13.2",
+    "streamlit>=1.47.0",
+    "torch==2.5.1",
+    "torchaudio==2.5.1",
+    "torchvision==0.20.1",
+    "transformers>=4.40.0",
+    "sentencepiece>=0.1.99",
+    "rouge-score>=0.1.2",
+    "datasets>=2.18.0",
+    "xgboost>=3.0.2",
+    "chardet>=5.2.0",
+    "gradio>=5.44.0",
+    "panel>=1.7.5",
+    "dash>=3.2.0",
+    "nicegui>=2.23.3",
+    "pywebio>=1.8.4",
+    "reflex>=0.8.3",
+    "fastapi-htmx>=0.5.0",
+    "bokeh>=3.7.3",
+    "dash-bootstrap-components>=2.0.4",
+    "shiny>=1.4.0",
+    "shinyswatch>=0.9.0",
+]
+
+# 默认使用清华源
+[[tool.uv.index]]
+name = "default"
+url = "https://pypi.tuna.tsinghua.edu.cn/simple/"
+verify = true
+
+[tool.uv]
+# 优先使用系统已安装的 Python，而不是自动下载
+python-preference = "system"
+
+[tool.uv.sources]
+torch = [
+    { index = "pytorch-cu124", marker = "sys_platform == 'linux' or sys_platform == 'win32'" },
+    # { index = "pytorch-cpu", marker = "sys_platform == 'linux' or sys_platform == 'win32'" },
+]
+torchvision = [
+    { index = "pytorch-cu124", marker = "sys_platform == 'linux' or sys_platform == 'win32'" },
+    # { index = "pytorch-cpu", marker = "sys_platform == 'linux' or sys_platform == 'win32'" },
+]
+torchaudio = [
+    { index = "pytorch-cu124", marker = "sys_platform == 'linux' or sys_platform == 'win32'" },
+    # { index = "pytorch-cpu", marker = "sys_platform == 'linux' or sys_platform == 'win32'" },
+]
+
+[[tool.uv.index]]
+name = "pytorch-cu124"
+url = "https://download.pytorch.org/whl/cu124"
+explicit = true
+
+# CPU版本PyTorch索引 - 如需使用请取消注释
+# [[tool.uv.index]]
+# name = "pytorch-cpu"
+# url = "https://download.pytorch.org/whl/cpu"
+# explicit = true
+####

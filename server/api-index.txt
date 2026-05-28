@@ -1,0 +1,179 @@
+=========================================
+Django API Index
+Export Time: 2025-11-28 12:18:47
+Server: http://localhost:12340
+=========================================
+
+[1] POST /dataset/chart/
+    Summary: 根据指定字段生成图表可视化配置
+    Tag: 图表数据API
+    JSON Location: paths['/dataset/chart/']['post']
+
+[2] GET /dataset/dataset/
+    Summary: 数据集的 API 视图集
+提供标准的 CRUD 操作
+    Tag: dataset
+    JSON Location: paths['/dataset/dataset/']['get']
+
+[3] POST /dataset/dataset/
+    Summary: 数据集的 API 视图集
+提供标准的 CRUD 操作
+    Tag: dataset
+    JSON Location: paths['/dataset/dataset/']['post']
+
+[4] GET /dataset/dataset/{id}/
+    Summary: 数据集的 API 视图集
+提供标准的 CRUD 操作
+    Tag: dataset
+    JSON Location: paths['/dataset/dataset/{id}/']['get']
+
+[5] PUT /dataset/dataset/{id}/
+    Summary: 数据集的 API 视图集
+提供标准的 CRUD 操作
+    Tag: dataset
+    JSON Location: paths['/dataset/dataset/{id}/']['put']
+
+[6] PATCH /dataset/dataset/{id}/
+    Summary: 数据集的 API 视图集
+提供标准的 CRUD 操作
+    Tag: dataset
+    JSON Location: paths['/dataset/dataset/{id}/']['patch']
+
+[7] DELETE /dataset/dataset/{id}/
+    Summary: 数据集的 API 视图集
+提供标准的 CRUD 操作
+    Tag: dataset
+    JSON Location: paths['/dataset/dataset/{id}/']['delete']
+
+[8] GET /dataset/fields/
+    Summary: 返回数据集的字段信息
+    Tag: dataset
+    JSON Location: paths['/dataset/fields/']['get']
+
+[9] POST /dataset/map/
+    Summary: 根据指定字段生成地图可视化数据
+    Tag: 图表数据API
+    JSON Location: paths['/dataset/map/']['post']
+
+[10] GET /functions/default_function/
+    Summary: 
+    Tag: functions
+    JSON Location: paths['/functions/default_function/']['get']
+
+[11] POST /functions/default_function/
+    Summary: 
+    Tag: functions
+    JSON Location: paths['/functions/default_function/']['post']
+
+[12] GET /functions/default_function/{id}/
+    Summary: 
+    Tag: functions
+    JSON Location: paths['/functions/default_function/{id}/']['get']
+
+[13] PUT /functions/default_function/{id}/
+    Summary: 
+    Tag: functions
+    JSON Location: paths['/functions/default_function/{id}/']['put']
+
+[14] PATCH /functions/default_function/{id}/
+    Summary: 
+    Tag: functions
+    JSON Location: paths['/functions/default_function/{id}/']['patch']
+
+[15] DELETE /functions/default_function/{id}/
+    Summary: 
+    Tag: functions
+    JSON Location: paths['/functions/default_function/{id}/']['delete']
+
+[16] GET /functions/fields/
+    Summary: 返回指定功能的字段信息
+    Tag: functions
+    JSON Location: paths['/functions/fields/']['get']
+
+[17] GET /functions/fields/{function_name}/
+    Summary: 返回指定功能的字段信息
+    Tag: functions
+    JSON Location: paths['/functions/fields/{function_name}/']['get']
+
+[18] GET /history/history/
+    Summary: 获取历史记录列表
+    Tag: history
+    JSON Location: paths['/history/history/']['get']
+
+[19] POST /history/history/
+    Summary: 创建历史记录
+    Tag: history
+    JSON Location: paths['/history/history/']['post']
+
+[20] GET /history/history/{id}/
+    Summary: 获取单个历史记录
+    Tag: history
+    JSON Location: paths['/history/history/{id}/']['get']
+
+[21] PUT /history/history/{id}/
+    Summary: 更新历史记录
+    Tag: history
+    JSON Location: paths['/history/history/{id}/']['put']
+
+[22] PATCH /history/history/{id}/
+    Summary: 历史记录API视图集
+提供完整的CRUD操作
+    Tag: history
+    JSON Location: paths['/history/history/{id}/']['patch']
+
+[23] DELETE /history/history/{id}/
+    Summary: 删除历史记录
+    Tag: history
+    JSON Location: paths['/history/history/{id}/']['delete']
+
+[24] GET /users/users/
+    Summary: 获取用户列表
+    Tag: users
+    JSON Location: paths['/users/users/']['get']
+
+[25] POST /users/users/
+    Summary: 创建新用户
+    Tag: users
+    JSON Location: paths['/users/users/']['post']
+
+[26] POST /users/users/login/
+    Summary: 用户登录
+    Tag: users
+    JSON Location: paths['/users/users/login/']['post']
+
+[27] POST /users/users/logout/
+    Summary: 用户登出
+    Tag: users
+    JSON Location: paths['/users/users/logout/']['post']
+
+[28] POST /users/users/update_password/
+    Summary: 更新密码
+    Tag: users
+    JSON Location: paths['/users/users/update_password/']['post']
+
+[29] GET /users/users/{id}/
+    Summary: 获取单个用户
+    Tag: users
+    JSON Location: paths['/users/users/{id}/']['get']
+
+[30] PUT /users/users/{id}/
+    Summary: 用户管理API视图集
+提供用户的CRUD操作和登录/登出功能
+    Tag: users
+    JSON Location: paths['/users/users/{id}/']['put']
+
+[31] PATCH /users/users/{id}/
+    Summary: 用户管理API视图集
+提供用户的CRUD操作和登录/登出功能
+    Tag: users
+    JSON Location: paths['/users/users/{id}/']['patch']
+
+[32] DELETE /users/users/{id}/
+    Summary: 用户管理API视图集
+提供用户的CRUD操作和登录/登出功能
+    Tag: users
+    JSON Location: paths['/users/users/{id}/']['delete']
+
+=========================================
+Total: 32 APIs
+=========================================
